@@ -1,0 +1,8 @@
+@font-face {
+    font-family: "Helvetica";
+    src: url("/fonts/Helvetica.ttc") format("truetype");
+}
+
+body{
+    font-family: "Helvetica", sans-serif;
+}
