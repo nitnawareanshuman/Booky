@@ -3,8 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <nav class="w-full h-16 px-10 flex items-center bg-white">
+    <nav class="w-full h-16 px-10 flex justify-between items-center bg-white">
       <h1 class="text-3xl font-bold text-black-500">Scatch</h1>
+      <% var loggedin = typeof loggedin !== "undefined" ? loggedin : true %>
+      <% if(loggedin) { %>
+        <div class="flex gap-5">
+        <a href="/shop">Shop</a>
+        <a href="/cart">Cart</a>
+        <a href="">My Account</a>
+        <a class="text-red-500" href="/users/logout">Logout</a>
+      </div>
+      <% } %>
+      
     </nav>
     <link
       href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
